@@ -48,7 +48,7 @@ Initialization writes project state under `.pi/tdd-guardian/`. Enforcement is op
 The gallery indexes npm packages, not GitHub repositories directly. Publish this package publicly to npm:
 
 ```bash
-npm login
+npm login --registry=https://registry.npmjs.org/
 npm publish
 ```
 
