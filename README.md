@@ -14,7 +14,7 @@ A git-installable [pi package](https://pi.dev/packages) port of [xiaolai/tdd-gua
 From npm (the source indexed by the pi package gallery):
 
 ```bash
-pi install npm:tdd-guardian-for-pi
+pi install npm:tdd-guardian
 ```
 
 Or directly from GitHub:
@@ -52,7 +52,7 @@ npm login --registry=https://registry.npmjs.org/
 npm publish
 ```
 
-The `pi-package` keyword makes it discoverable by [pi.dev/packages](https://pi.dev/packages). After npm publication and gallery indexing, install it with `pi install npm:tdd-guardian-for-pi`.
+The `pi-package` keyword makes it discoverable by [pi.dev/packages](https://pi.dev/packages). After npm publication and gallery indexing, install it with `pi install npm:tdd-guardian`.
 
 ## Lifecycle mapping
 
