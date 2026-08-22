@@ -11,13 +11,19 @@ A git-installable [pi package](https://pi.dev/packages) port of [xiaolai/tdd-gua
 
 ## Install
 
-From a GitHub repository containing this package:
+From npm (the source indexed by the pi package gallery):
 
 ```bash
-pi install git:github.com/YOUR_NAME/tdd-guardian-for-pi
+pi install npm:tdd-guardian-for-pi
 ```
 
-Try a checkout without permanently installing it:
+Or directly from GitHub:
+
+```bash
+pi install git:github.com/joqk12345/tdd-guardian-for-pi
+```
+
+Try a local checkout without permanently installing it:
 
 ```bash
 pi -e ./extensions/tdd-guardian.ts
@@ -37,21 +43,16 @@ Then open a target project and run:
 
 Initialization writes project state under `.pi/tdd-guardian/`. Enforcement is opt-in: `enforceOnTaskCompleted` and `blockCommitWithoutFreshGate` both default to `false`.
 
-## Publish as a git-backed pi package
+## Publish to the pi package gallery
 
-1. Create an empty GitHub repository.
-2. Add it as `origin`, commit, and push:
+The gallery indexes npm packages, not GitHub repositories directly. Publish this package publicly to npm:
 
-   ```bash
-   git remote add origin git@github.com:YOUR_NAME/tdd-guardian-for-pi.git
-   git add .
-   git commit -m "feat: port TDD Guardian to pi"
-   git push -u origin main
-   ```
+```bash
+npm login
+npm publish
+```
 
-3. Keep the `pi-package` keyword in `package.json`; this is the gallery discoverability tag used by [pi.dev/packages](https://pi.dev/packages).
-4. Test the public source with `pi -e git:github.com/YOUR_NAME/tdd-guardian-for-pi` before sharing it.
-5. Add your final Git repository URL to `package.json` as the `repository` field once the destination is known.
+The `pi-package` keyword makes it discoverable by [pi.dev/packages](https://pi.dev/packages). After npm publication and gallery indexing, install it with `pi install npm:tdd-guardian-for-pi`.
 
 ## Lifecycle mapping
 

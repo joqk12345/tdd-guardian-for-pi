@@ -7,6 +7,12 @@
     "name": "Xiaolai Li",
     "url": "https://github.com/xiaolai"
   },
+  "contributors": [
+    {
+      "name": "joqk12345",
+      "url": "https://github.com/joqk12345"
+    }
+  ],
   "keywords": [
     "pi-package",
     "pi",
@@ -16,7 +22,25 @@
     "mutation-testing",
     "quality-gates"
   ],
-  "homepage": "https://github.com/xiaolai/tdd-guardian-for-claude",
+  "homepage": "https://github.com/joqk12345/tdd-guardian-for-pi#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joqk12345/tdd-guardian-for-pi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joqk12345/tdd-guardian-for-pi/issues"
+  },
+  "files": [
+    "extensions/",
+    "skills/",
+    "prompts/",
+    "scripts/",
+    "config/",
+    "UPSTREAM.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "engines": {
     "node": ">=20"
   },
